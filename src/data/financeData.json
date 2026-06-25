@@ -1,0 +1,63 @@
+[
+    {
+        "id": "phase 1",
+        "income": 10000,
+        "outflow": 5787
+    },
+    {
+        "id": "phase 2",
+        "income": 15600,
+        "outflow": 3555
+    },
+    {
+        "id": "phase 3",
+        "income": 50000,
+        "outflow": 30800
+    },
+    {
+        "id": "phase 4",
+        "income": 102300,
+        "outflow": 5060
+    },
+    {
+        "id": "phase 5",
+        "income": 70000,
+        "outflow": 50000
+    },
+    {
+        "id": "phase 6",
+        "income": 80000,
+        "outflow": 50600
+    },
+    {
+        "id": "phase 7",
+        "income": 90000,
+        "outflow": 34000
+    },
+    {
+        "id": "phase 8",
+        "income": 100000,
+        "outflow": 80000
+    },
+    {
+        "id": "phase 9",
+        "income": 90000,
+        "outflow": 49000
+    },
+    {
+        "id": "phase 10",
+        "income": 120000,
+        "outflow": 95474
+    },
+    {
+        "id": "phase 11",
+        "income": 130000,
+        "outflow": 100000
+    },
+    {
+        "id": "phase 12",
+        "income": 140000,
+        "outflow": 82000
+    }
+           
+]

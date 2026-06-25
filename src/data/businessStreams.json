@@ -1,0 +1,14 @@
+[
+    {
+        "label": "digital products",
+        "value": 42
+    },
+    {
+        "label": "physical products",
+        "value": 58
+    },
+    {
+        "label": "services",
+        "value": 30
+    }
+]

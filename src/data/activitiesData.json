@@ -1,0 +1,8 @@
+[
+    {"label" : "Running"},  
+    {"label" : "Swimming"},  
+    {"label" : "Cycling"},  
+    {"label" : "Hiking"},  
+    {"label" : "Yoga"} ,
+    {"label" : "Weightlifting"}
+]
